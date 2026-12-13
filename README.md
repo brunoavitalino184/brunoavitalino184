@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**brunoavitalino184/brunoavitalino184** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá! Eu sou Bruno 👋
 
-Here are some ideas to get you started:
+### Técnico de Suporte de Sistemas | Estudante de Análise de Sistemas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou profissional de TI com atuação em suporte técnico, hardware e software, buscando constantemente aprimorar meus conhecimentos e desenvolver novas habilidades.
+
+Atualmente, estou direcionando meus estudos para:
+
+- Suporte técnico e infraestrutura de TI
+- Administração de sistemas Windows
+- Redes de computadores
+- Desenvolvimento de sistemas
+- Automação de tarefas
+
+### 🛠️ Conhecimentos e tecnologias
+
+- Hardware e manutenção de computadores
+- Instalação e configuração de sistemas operacionais
+- Suporte técnico de hardware e software
+- Noções de redes de computadores
+
+### 📚 Atualmente estudando
+
+- Git e GitHub
+- Lógica de programação
+- Python
+- PowerShell
+- Redes e infraestrutura
+
+### 🎯 Objetivo
+
+Construir projetos práticos, desenvolver minhas habilidades técnicas e evoluir profissionalmente na área de Tecnologia da Informação.
